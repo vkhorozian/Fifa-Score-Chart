@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Algeria",
+    "group": "J",
+    "code": "ALG",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Argentina",
+    "group": "J",
+    "code": "ARG",
+    "confederation": "CONMEBOL"
+  },
+  {
+    "name": "Australia",
+    "group": "D",
+    "code": "AUS",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Austria",
+    "group": "J",
+    "code": "AUT",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Belgium",
+    "group": "G",
+    "code": "BEL",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Bosnia & Herzegovina",
+    "group": "B",
+    "code": "BIH",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Brazil",
+    "group": "C",
+    "code": "BRA",
+    "confederation": "CONMEBOL"
+  },
+  {
+    "name": "Canada",
+    "group": "B",
+    "code": "CAN",
+    "confederation": "CONCACAF"
+  },
+  {
+    "name": "Cape Verde",
+    "group": "H",
+    "code": "CPV",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Colombia",
+    "group": "K",
+    "code": "COL",
+    "confederation": "CONMEBOL"
+  },
+  {
+    "name": "Croatia",
+    "group": "L",
+    "code": "CRO",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Curaçao",
+    "group": "E",
+    "code": "CUW",
+    "confederation": "CONCACAF"
+  },
+  {
+    "name": "Czech Republic",
+    "group": "A",
+    "code": "CZE",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "DR Congo",
+    "group": "K",
+    "code": "COD",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Ecuador",
+    "group": "E",
+    "code": "ECU",
+    "confederation": "CONMEBOL"
+  },
+  {
+    "name": "Egypt",
+    "group": "G",
+    "code": "EGY",
+    "confederation": "CAF"
+  },
+  {
+    "name": "England",
+    "group": "L",
+    "code": "ENG",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "France",
+    "group": "I",
+    "code": "FRA",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Germany",
+    "group": "E",
+    "code": "GER",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Ghana",
+    "group": "L",
+    "code": "GHA",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Haiti",
+    "group": "C",
+    "code": "HAI",
+    "confederation": "CONCACAF"
+  },
+  {
+    "name": "Iran",
+    "group": "G",
+    "code": "IRN",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Iraq",
+    "group": "I",
+    "code": "IRQ",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Ivory Coast",
+    "group": "E",
+    "code": "CIV",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Japan",
+    "group": "F",
+    "code": "JPN",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Jordan",
+    "group": "J",
+    "code": "JOR",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Mexico",
+    "group": "A",
+    "code": "MEX",
+    "confederation": "CONCACAF"
+  },
+  {
+    "name": "Morocco",
+    "group": "C",
+    "code": "MAR",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Netherlands",
+    "group": "F",
+    "code": "NED",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "New Zealand",
+    "group": "G",
+    "code": "NZL",
+    "confederation": "OFC"
+  },
+  {
+    "name": "Norway",
+    "group": "I",
+    "code": "NOR",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Panama",
+    "group": "L",
+    "code": "PAN",
+    "confederation": "CONCACAF"
+  },
+  {
+    "name": "Paraguay",
+    "group": "D",
+    "code": "PAR",
+    "confederation": "CONMEBOL"
+  },
+  {
+    "name": "Portugal",
+    "group": "K",
+    "code": "POR",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Qatar",
+    "group": "B",
+    "code": "QAT",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Saudi Arabia",
+    "group": "H",
+    "code": "KSA",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Scotland",
+    "group": "C",
+    "code": "SCO",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Senegal",
+    "group": "I",
+    "code": "SEN",
+    "confederation": "CAF"
+  },
+  {
+    "name": "South Africa",
+    "group": "A",
+    "code": "RSA",
+    "confederation": "CAF"
+  },
+  {
+    "name": "South Korea",
+    "group": "A",
+    "code": "KOR",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Spain",
+    "group": "H",
+    "code": "ESP",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Sweden",
+    "group": "F",
+    "code": "SWE",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Switzerland",
+    "group": "B",
+    "code": "SUI",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Tunisia",
+    "group": "F",
+    "code": "TUN",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Turkey",
+    "group": "D",
+    "code": "TUR",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "USA",
+    "group": "D",
+    "code": "USA",
+    "confederation": "CONCACAF"
+  },
+  {
+    "name": "Uruguay",
+    "group": "H",
+    "code": "URU",
+    "confederation": "CONMEBOL"
+  },
+  {
+    "name": "Uzbekistan",
+    "group": "K",
+    "code": "UZB",
+    "confederation": "AFC"
+  }
+]
